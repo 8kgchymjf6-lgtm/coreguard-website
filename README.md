@@ -35,7 +35,8 @@ Run:
 
 ## Publication
 
-The website source is public, but GitHub Pages publication and the final privacy review are pending.
+The website is published through GitHub Pages, and CoreGuard 1.0 is available as a free, stable GitHub release.
+The final privacy review is pending.
 GitHub Issues are intended for non-sensitive community support. They are public;
 do not submit personal data or security vulnerabilities there.
 A suitable private route for privacy-rights requests remains unresolved.
@@ -45,6 +46,8 @@ The CoreGuard application source code is maintained separately.
 ## Release baseline
 
 CoreGuard 1.0, build 16.
+Official release: https://github.com/8kgchymjf6-lgtm/coreguard/releases/tag/v1.0
+The downloadable app is ad hoc signed and not Apple-notarized.
 Apple Silicon, macOS 14 or later.
 
 
