@@ -10,7 +10,7 @@ unnecessary dependencies or external scripts.
 
 Validate website changes with:
 
-    python3 tests/validate.py
+    python3 tests/validate-website.py
 
 The project license does not override existing
 third-party rights or notices.
