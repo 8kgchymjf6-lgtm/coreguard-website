@@ -35,8 +35,10 @@ Run:
 
 ## Publication
 
-Publication requires completed publisher information,
-verified community support, a private privacy inquiry channel and final privacy review.
+The website source is public, but GitHub Pages publication and the final privacy review are pending.
+GitHub Issues are intended for non-sensitive community support. They are public;
+do not submit personal data or security vulnerabilities there.
+A suitable private route for privacy-rights requests remains unresolved.
 
 The CoreGuard application source code is maintained separately.
 
@@ -61,5 +63,5 @@ MIT License. See [LICENSE](LICENSE).
 
 Existing third-party rights and notices remain applicable.
 
-Project repository (planned):
+Project repository:
 https://github.com/8kgchymjf6-lgtm/coreguard
