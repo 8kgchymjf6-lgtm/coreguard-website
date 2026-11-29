@@ -176,9 +176,12 @@
                 <summary>How long is monitoring history retained?</summary>
                 <div class="faq-content">
                     <p>
-                        Monitoring samples are retained locally
-                        for up to seven days. Alert history retains
-                        up to 50 events per node profile.
+                        Monitoring history uses a rolling seven-day window.
+                        Older samples are excluded when history is loaded
+                        and removed from persistent storage when new
+                        samples are saved. Previously stored samples
+                        may remain on disk until then.
+                        Alert history retains up to 50 events per node profile.
                     </p>
                     <p>
                         Monitoring history can be cleared
