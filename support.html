@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="CoreGuard support, troubleshooting and frequently asked questions for Bitcoin Core monitoring on macOS.">
+    <meta name="theme-color" content="#0c0e12">
+    <title>Support — CoreGuard</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <link rel="canonical" href="https://8kgchymjf6-lgtm.github.io/coreguard-website/support.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="CoreGuard">
+    <meta property="og:title" content="Support — CoreGuard">
+    <meta property="og:description" content="CoreGuard support, troubleshooting and frequently asked questions for Bitcoin Core monitoring on macOS.">
+    <meta property="og:url" content="https://8kgchymjf6-lgtm.github.io/coreguard-website/support.html">
+    <meta property="og:image" content="https://8kgchymjf6-lgtm.github.io/coreguard-website/assets/images/screenshots/01-dashboard.png">
+    <meta property="og:image:width" content="2880">
+    <meta property="og:image:height" content="1800">
+    <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <nav class="container navigation" aria-label="Main navigation">
+            <a class="brand" href="index.html">
+                <img src="assets/images/coreguard-brand.png"
+                     width="40" height="40" alt="">
+                <span>CoreGuard</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html#features">Features</a>
+                <a href="getting-started.html">Getting Started</a>
+                <a href="support.html" aria-current="page">Support</a>
+                <a href="privacy.html">Privacy</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main" class="container">
+        <article class="document">
+            <div class="eyebrow">CoreGuard Support</div>
+            <h1>How can we help?</h1>
+
+            <p class="lead">
+                Find answers to common questions and resolve
+                issues with your local node monitoring setup.
+            </p>
+
+            <div class="notice">
+                <strong>New to CoreGuard?</strong>
+                <p>
+                    Start with our
+                    <a href="getting-started.html">Getting Started guide</a>
+                    for system requirements and configuration.
+                </p>
+            </div>
+
+            <h2>Bitcoin Core connectivity</h2>
+
+            <details class="faq">
+                <summary>Why is my node disconnected?</summary>
+                <div class="faq-content">
+                    <ul>
+                        <li>Confirm that Bitcoin Core is running.</li>
+                        <li>Verify that RPC access is enabled.</li>
+                        <li>Check your selected root data directory.</li>
+                        <li>Verify the configured network and RPC port.</li>
+                        <li>Confirm access to the local RPC cookie.</li>
+                        <li>Use manual Refresh to retry the connection.</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="faq">
+                <summary>Why is synchronization unverified?</summary>
+                <div class="faq-content">
+                    <p>
+                        Local blockchain synchronization does not
+                        establish network freshness when peers are
+                        unavailable or networking is disabled.
+                    </p>
+                    <p>
+                        Check Bitcoin Core network connectivity
+                        and peer status.
+                    </p>
+                </div>
+            </details>
+
+            <details class="faq">
+                <summary>Can CoreGuard operate my Bitcoin node?</summary>
+                <div class="faq-content">
+                    <p>
+                        No. CoreGuard monitors an existing local
+                        Bitcoin Core node using read-only RPC requests.
+                        It does not manage wallets, execute transactions
+                        or modify node configuration.
+                    </p>
+                </div>
+            </details>
+
+            <h2>Tor connectivity</h2>
+
+            <details class="faq">
+                <summary>Why are Tor diagnostics unavailable?</summary>
+                <div class="faq-content">
+                    <ul>
+                        <li>Confirm that your local Tor service is running.</li>
+                        <li>Verify the SOCKS and ControlPort configuration.</li>
+                        <li>Check SAFECOOKIE authentication.</li>
+                        <li>Confirm access to the Tor authentication cookie.</li>
+                        <li>Run the manual Tor diagnostic test.</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="faq">
+                <summary>Why are some Tor peers pending verification?</summary>
+                <div class="faq-content">
+                    <p>
+                        Proxy configuration alone does not establish
+                        that an individual peer connection has been
+                        verified through a Tor circuit.
+                    </p>
+                    <p>
+                        CoreGuard distinguishes configured proxy usage
+                        from connections confirmed through available
+                        local Tor stream information.
+                    </p>
+                </div>
+            </details>
+
+            <details class="faq">
+                <summary>Why does CoreGuard request cookie directory access?</summary>
+                <div class="faq-content">
+                    <p>
+                        Tor may replace its authentication cookie.
+                        Authorizing the containing directory helps
+                        preserve access when the cookie is replaced.
+                    </p>
+                    <p>
+                        CoreGuard requests read-only access to
+                        authorized resources.
+                    </p>
+                </div>
+            </details>
+
+            <details class="faq">
+                <summary>Does CoreGuard guarantee anonymity?</summary>
+                <div class="faq-content">
+                    <p>
+                        No. CoreGuard provides local Tor diagnostics.
+                        It does not guarantee anonymity or independently
+                        verify public Tor exit IP addresses.
+                    </p>
+                </div>
+            </details>
+
+            <h2>Notifications and history</h2>
+
+            <details class="faq">
+                <summary>Why am I not receiving notifications?</summary>
+                <div class="faq-content">
+                    <ul>
+                        <li>Check notification permissions in macOS System Settings.</li>
+                        <li>Review CoreGuard notification preferences.</li>
+                        <li>Check configured quiet hours and macOS Focus settings.</li>
+                        <li>Use the built-in test notification.</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="faq">
+                <summary>How long is monitoring history retained?</summary>
+                <div class="faq-content">
+                    <p>
+                        Monitoring samples are retained locally
+                        for up to seven days. Alert history retains
+                        up to 50 events per node profile.
+                    </p>
+                    <p>
+                        Monitoring history can be cleared
+                        through the application.
+                    </p>
+                </div>
+            </details>
+
+            <h2>Privacy and diagnostics</h2>
+
+            <details class="faq">
+                <summary>Does CoreGuard collect monitoring data?</summary>
+                <div class="faq-content">
+                    <p>
+                        CoreGuard processes monitoring information
+                        locally and does not transmit it to the
+                        developer for analytics, advertising or
+                        remote storage.
+                    </p>
+                    <p>
+                        Read our <a href="privacy.html">Privacy Policy</a>
+                        for further information.
+                    </p>
+                </div>
+            </details>
+
+            <details class="faq">
+                <summary>What information should I provide when reporting an issue?</summary>
+                <div class="faq-content">
+                    <ul>
+                        <li>CoreGuard version and build number.</li>
+                        <li>macOS version.</li>
+                        <li>Bitcoin Core version.</li>
+                        <li>Tor version, if relevant.</li>
+                        <li>A description of the issue.</li>
+                        <li>Steps to reproduce the issue.</li>
+                    </ul>
+                    <p>
+                        Review the built-in diagnostic summary
+                        before sharing it.
+                    </p>
+                </div>
+            </details>
+
+            <div class="notice">
+                <strong>Protect your sensitive information</strong>
+                <p>
+                    Never share RPC cookies, Tor authentication
+                    cookies, wallet credentials, private keys
+                    or seed phrases.
+                </p>
+            </div>
+
+            <h2>Contact support</h2>
+
+            <p>
+                Community support is planned through GitHub Issues. The public repository will be available after release preparation.
+            </p>
+
+            <p>
+                CoreGuard is an independent monitoring application.
+                Bitcoin Core and Tor are separate software projects.
+            </p>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-layout">
+            <div>
+                <a class="brand" href="index.html">
+                    <img src="assets/images/coreguard-brand.png"
+                         width="40" height="40" alt="">
+                    <span>CoreGuard</span>
+                </a>
+                <p>Your node. Your network. Your control.</p>
+                <p>Independent Bitcoin Core monitoring for macOS.</p>
+                <p>© 2026 Matias Lund</p>
+            </div>
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="index.html">Home</a>
+                <a href="getting-started.html">Getting Started</a>
+                <a href="support.html">Support</a>
+                <a href="privacy.html">Privacy Policy</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

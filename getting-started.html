@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Learn how to configure CoreGuard for local Bitcoin Core monitoring on your Mac.">
+    <meta name="theme-color" content="#0c0e12">
+    <title>Getting Started — CoreGuard</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <link rel="canonical" href="https://8kgchymjf6-lgtm.github.io/coreguard-website/getting-started.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="CoreGuard">
+    <meta property="og:title" content="Getting Started — CoreGuard">
+    <meta property="og:description" content="Learn how to configure CoreGuard for local Bitcoin Core monitoring on your Mac.">
+    <meta property="og:url" content="https://8kgchymjf6-lgtm.github.io/coreguard-website/getting-started.html">
+    <meta property="og:image" content="https://8kgchymjf6-lgtm.github.io/coreguard-website/assets/images/screenshots/01-dashboard.png">
+    <meta property="og:image:width" content="2880">
+    <meta property="og:image:height" content="1800">
+    <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <nav class="container navigation" aria-label="Main navigation">
+            <a class="brand" href="index.html">
+                <img src="assets/images/coreguard-brand.png"
+                     width="40" height="40" alt="">
+                <span>CoreGuard</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html#features">Features</a>
+                <a href="getting-started.html" aria-current="page">Getting Started</a>
+                <a href="support.html">Support</a>
+                <a href="privacy.html">Privacy</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main" class="container">
+        <article class="document">
+            <div class="eyebrow">CoreGuard Documentation</div>
+
+            <h1>Getting started.</h1>
+
+            <p class="lead">
+                Connect CoreGuard to your local Bitcoin Core node
+                and start monitoring directly from your Mac menu bar.
+            </p>
+
+            <h2>System requirements</h2>
+
+            <ul>
+                <li>Mac with Apple Silicon.</li>
+                <li>macOS 14 or later.</li>
+                <li>A configured local Bitcoin Core node.</li>
+                <li>Optional local Tor installation.</li>
+            </ul>
+
+            <div class="notice">
+                <strong>Before you begin</strong>
+                <p>
+                    CoreGuard monitors an existing Bitcoin Core node.
+                    It does not install or operate a node, manage wallets
+                    or execute transactions.
+                </p>
+            </div>
+
+            <h2>01. Prepare Bitcoin Core</h2>
+
+            <p>
+                Make sure Bitcoin Core is installed and running on
+                the same Mac as CoreGuard.
+            </p>
+
+            <p>
+                Enable the Bitcoin Core RPC server if necessary by
+                adding <code>server=1</code> to the Bitcoin Core
+                configuration file and restarting Bitcoin Core.
+            </p>
+
+            <p>
+                Keep RPC access local. CoreGuard does not require
+                exposing your RPC server to the internet.
+            </p>
+
+            <h2>02. Open CoreGuard</h2>
+
+            <p>
+                Once installed, launch CoreGuard from Applications.
+                Select the CoreGuard icon in the macOS menu bar
+                to open the monitoring dashboard.
+            </p>
+
+            <h2>03. Connect your node</h2>
+
+            <ol>
+                <li>Open CoreGuard settings.</li>
+                <li>Select the Node settings tab.</li>
+                <li>Choose your Bitcoin Core root data directory.</li>
+                <li>Configure the network and RPC port if necessary.</li>
+                <li>Apply your settings and return to the dashboard.</li>
+            </ol>
+
+            <p>The standard Bitcoin Core data directory on macOS is:</p>
+
+            <p><code>~/Library/Application Support/Bitcoin</code></p>
+
+            <p>
+                CoreGuard uses the local RPC authentication cookie
+                and read-only access to authorized resources.
+            </p>
+
+            <div class="showcase">
+                <a class="screenshot-link"
+                   href="assets/images/screenshots/04-configuration.png"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="View node configuration screenshot in a new tab">
+                    <img src="assets/images/screenshots/04-configuration.png"
+                         width="2880" height="1800" loading="lazy"
+                         alt="CoreGuard node profile and configuration settings">
+                </a>
+            </div>
+
+            <h2>04. Verify your connection</h2>
+
+            <p>
+                Open the dashboard and verify that CoreGuard can
+                retrieve your node status, block height,
+                synchronization and peer connections.
+            </p>
+
+            <p>
+                If the connection is unavailable, check your node
+                configuration and use the manual Refresh function.
+            </p>
+
+            <h2>05. Configure Tor diagnostics</h2>
+
+            <p>
+                Tor diagnostics are optional and require a compatible
+                local Tor configuration.
+            </p>
+
+            <ul>
+                <li>Confirm that your local Tor service is running.</li>
+                <li>Verify the configured SOCKS and ControlPort settings.</li>
+                <li>Authorize access to the Tor authentication cookie.</li>
+                <li>Prefer selecting the containing cookie directory.</li>
+                <li>Run the manual Tor diagnostic test.</li>
+            </ul>
+
+            <p>
+                CoreGuard supports local SAFECOOKIE authentication.
+                Tor diagnostics do not guarantee anonymity or
+                independently verify public exit IP addresses.
+            </p>
+
+            <h2>06. Personalize your experience</h2>
+
+            <p>
+                Configure menu bar information, individual node
+                profiles, notification preferences and quiet hours
+                to suit your monitoring needs.
+            </p>
+
+            <p>
+                Allow CoreGuard notifications in macOS System Settings
+                and use the built-in test notification to verify delivery.
+            </p>
+
+            <h2>Need assistance?</h2>
+
+            <p>
+                Visit the <a href="support.html">CoreGuard support page</a>
+                for troubleshooting and further guidance.
+            </p>
+
+            <div class="notice">
+                <strong>Release information</strong>
+                <p>Mac App Store release pending.</p>
+            </div>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-layout">
+            <div>
+                <a class="brand" href="index.html">
+                    <img src="assets/images/coreguard-brand.png"
+                         width="40" height="40" alt="">
+                    <span>CoreGuard</span>
+                </a>
+                <p>Your node. Your network. Your control.</p>
+                <p>Independent Bitcoin Core monitoring for macOS.</p>
+                <p>© 2026 Matias Lund</p>
+            </div>
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="index.html">Home</a>
+                <a href="getting-started.html">Getting Started</a>
+                <a href="support.html">Support</a>
+                <a href="privacy.html">Privacy Policy</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

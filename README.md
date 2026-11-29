@@ -1,0 +1,65 @@
+# CoreGuard Website
+
+Official product website and support documentation for CoreGuard,
+a native Bitcoin Core monitoring application for macOS.
+
+## Architecture
+
+- Static HTML and CSS.
+- No JavaScript dependencies.
+- No external fonts or analytics scripts.
+- Responsive layout and native HTML interactions.
+- GitHub Pages deployment.
+
+## Pages
+
+- Home
+- Getting Started
+- Support
+- Privacy Policy
+- Custom 404 page
+
+## Local preview
+
+Run:
+
+    python3 -m http.server 8080 --bind 127.0.0.1
+
+Open http://127.0.0.1:8080 in a browser.
+
+## Validation
+
+Run:
+
+    python3 tests/validate.py
+
+## Publication
+
+Publication requires completed publisher information,
+verified community support, a private privacy inquiry channel and final privacy review.
+
+The CoreGuard application source code is maintained separately.
+
+## Release baseline
+
+CoreGuard 1.0, build 16.
+Apple Silicon, macOS 14 or later.
+
+
+## Open source
+
+CoreGuard is free and open source.
+
+Built for privacy, transparency and self-sovereignty,
+in the spirit of Bitcoin.
+
+Your node. Your network. Your control.
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
+
+Existing third-party rights and notices remain applicable.
+
+Project repository (planned):
+https://github.com/8kgchymjf6-lgtm/coreguard

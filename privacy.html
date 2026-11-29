@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Learn how CoreGuard processes information locally and protects your privacy.">
+    <meta name="theme-color" content="#0c0e12">
+    <title>Privacy Policy — CoreGuard</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <link rel="canonical" href="https://8kgchymjf6-lgtm.github.io/coreguard-website/privacy.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="CoreGuard">
+    <meta property="og:title" content="Privacy Policy — CoreGuard">
+    <meta property="og:description" content="Learn how CoreGuard processes information locally and protects your privacy.">
+    <meta property="og:url" content="https://8kgchymjf6-lgtm.github.io/coreguard-website/privacy.html">
+    <meta property="og:image" content="https://8kgchymjf6-lgtm.github.io/coreguard-website/assets/images/screenshots/01-dashboard.png">
+    <meta property="og:image:width" content="2880">
+    <meta property="og:image:height" content="1800">
+    <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <nav class="container navigation" aria-label="Main navigation">
+            <a class="brand" href="index.html">
+                <img src="assets/images/coreguard-brand.png"
+                     width="40" height="40" alt="">
+                <span>CoreGuard</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html#features">Features</a>
+                <a href="getting-started.html">Getting Started</a>
+                <a href="support.html">Support</a>
+                <a href="privacy.html" aria-current="page">Privacy</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main" class="container">
+        <article class="document">
+            <div class="eyebrow">CoreGuard Privacy</div>
+
+            <h1>Privacy policy.</h1>
+
+            <p class="lead">
+                Your node. Your information.
+                CoreGuard is designed to operate locally.
+            </p>
+
+            <div class="notice">
+                <strong>Publication status</strong>
+                <p>
+                    Draft pending final legal review and confirmation of the effective date.
+                </p>
+            </div>
+
+            <h2>01. Overview</h2>
+
+            <p>
+                CoreGuard is a native macOS application for monitoring
+                locally accessible Bitcoin Core nodes.
+            </p>
+
+            <p>
+                CoreGuard operates without advertising, analytics
+                tracking, cloud-based monitoring or an application
+                user account.
+            </p>
+
+            <h2>02. Information processed locally</h2>
+
+            <p>
+                CoreGuard processes information on your device
+                to provide its monitoring functionality:
+            </p>
+
+            <ul>
+                <li>Bitcoin Core synchronization and blockchain status.</li>
+                <li>Network activity and peer connection information.</li>
+                <li>Local node configuration and authentication information.</li>
+                <li>Optional Tor connection and circuit diagnostics.</li>
+                <li>Application preferences and node profiles.</li>
+                <li>Monitoring history and notification history.</li>
+            </ul>
+
+            <h2>03. Authentication and file access</h2>
+
+            <p>
+                CoreGuard requests read-only access to user-selected
+                files and directories through the macOS App Sandbox.
+            </p>
+
+            <p>
+                Security-scoped bookmarks allow previously authorized
+                resources to be accessed after application restart.
+            </p>
+
+            <p>
+                Bitcoin Core authentication uses the local RPC cookie.
+                Tor authentication uses the SAFECOOKIE protocol.
+            </p>
+
+            <p>
+                Authentication cookie contents are not included
+                in monitoring history or diagnostic reports.
+            </p>
+
+            <h2>04. Network communication</h2>
+
+            <p>
+                CoreGuard communicates with local Bitcoin Core RPC,
+                SOCKS5 and Tor ControlPort endpoints.
+                Bitcoin Core RPC requests are read-only.
+            </p>
+
+            <p>
+                CoreGuard does not independently contact external
+                IP verification services or operate a remote
+                monitoring server.
+            </p>
+
+            <p>
+                Bitcoin Core and Tor are separate applications
+                with their own network activity and privacy practices.
+            </p>
+
+            <h2>05. Local storage and retention</h2>
+
+            <p>
+                Application preferences, node profiles, security-scoped
+                bookmarks and monitoring history are stored locally.
+            </p>
+
+            <ul>
+                <li>Monitoring samples are retained for up to seven days.</li>
+                <li>Alert history retains up to 50 events per node profile.</li>
+                <li>Monitoring history can be cleared through the application.</li>
+            </ul>
+
+            <p>
+                Peer addresses and Tor stream source endpoints used
+                for connection correlation are processed in memory
+                rather than retained in monitoring history.
+            </p>
+
+            <h2>06. Notifications</h2>
+
+            <p>
+                CoreGuard uses local macOS notifications to communicate
+                node status and configured monitoring alerts.
+            </p>
+
+            <p>
+                Notifications are subject to macOS notification
+                permissions and user preferences.
+            </p>
+
+            <h2>07. Data collection and sharing</h2>
+
+            <p>
+                CoreGuard does not transmit monitoring information
+                to the developer for analytics, advertising or
+                remote storage.
+            </p>
+
+            <p>
+                CoreGuard does not sell personal information or use
+                third-party advertising or analytics services.
+            </p>
+
+            <p>
+                Diagnostic information deliberately copied and shared
+                by a user is outside automatic application monitoring.
+            </p>
+
+            <h2>08. Distribution</h2>
+
+            <p>
+                CoreGuard is intended to be distributed free of charge.
+                CoreGuard does not process payments.
+                Apple and GitHub operate their respective services
+                under their own privacy policies and terms.
+            </p>
+
+            <h2>09. User controls</h2>
+
+            <p>
+                Users can manage node profiles, monitoring history,
+                notification preferences and authorized resources.
+            </p>
+
+            <p>
+                Access to local resources is subject to macOS permissions.
+            </p>
+
+            <h2>10. Website privacy</h2>
+
+            <p>
+                The CoreGuard website is designed without advertising,
+                analytics scripts, application accounts or embedded
+                third-party content.
+            </p>
+
+            <p>
+                The planned hosting provider is GitHub Pages.
+                GitHub logs and stores website visitor IP addresses
+                for security purposes.
+            </p>
+
+            <p>
+                <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">
+                    GitHub Privacy Statement
+                </a>
+            </p>
+
+            <h2>11. Community support</h2>
+
+            <p>
+                Community support is planned through GitHub Issues.
+                GitHub Issues are public and subject to GitHub
+                privacy policies and terms.
+            </p>
+
+            <p>
+                CoreGuard does not automatically transmit diagnostic
+                information to GitHub or the project maintainer.
+            </p>
+
+            <div class="notice">
+                <strong>Protect your sensitive information</strong>
+                <p>
+                    Never publish personal information, authentication
+                    cookies, wallet credentials, private keys
+                    or seed phrases.
+                </p>
+            </div>
+
+            <h2>12. Changes to this policy</h2>
+
+            <p>
+                This policy will be updated when material changes
+                to CoreGuard affect its privacy practices.
+            </p>
+
+            <h2>13. Publisher and contact</h2>
+
+            <ul>
+                <li>Publisher and data controller: Matias Lund.</li>
+                <li>Privacy inquiry channel: Pending final verification.</li>
+                <li>Effective date: Pending publication.</li>
+            </ul>
+
+            <p>
+                Subject to applicable data protection law,
+                you may have the right to access, correct or erase
+                your personal information, restrict processing,
+                object to processing and request data portability.
+            </p>
+
+            <p>
+                A suitable channel for privacy-related requests must be confirmed before publication.
+            </p>
+
+            <p>
+                You have the right to lodge a complaint with
+                a competent data protection authority, including
+                the Danish Data Protection Agency.
+            </p>
+
+            <p>
+                <a href="https://www.datatilsynet.dk/">
+                    Danish Data Protection Agency
+                </a>
+            </p>
+
+            <p>
+                Return to <a href="support.html">CoreGuard Support</a>
+                for product guidance.
+            </p>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-layout">
+            <div>
+                <a class="brand" href="index.html">
+                    <img src="assets/images/coreguard-brand.png"
+                         width="40" height="40" alt="">
+                    <span>CoreGuard</span>
+                </a>
+                <p>Your node. Your network. Your control.</p>
+                <p>Independent Bitcoin Core monitoring for macOS.</p>
+                <p>© 2026 Matias Lund</p>
+            </div>
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="index.html">Home</a>
+                <a href="getting-started.html">Getting Started</a>
+                <a href="support.html">Support</a>
+                <a href="privacy.html">Privacy Policy</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
