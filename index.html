@@ -68,20 +68,20 @@
 
                 <div class="eyebrow">Bitcoin Node Monitor for Mac</div>
 
-                <h1>Your node.<br>Your network.<br>Your control.</h1>
+                <h1>Your Bitcoin node, at a glance.</h1>
 
                 <p class="lead">
-                    Monitor your Bitcoin Core node directly from your
-                    Mac menu bar. Understand your network connectivity,
-                    follow synchronization and stay informed.
+                    Keep an eye on sync progress, peer connections and
+                    Tor status from your Mac menu bar. CoreGuard is free,
+                    open source and runs locally.
                 </p>
 
                 <div class="actions">
                     <a class="button button-primary" href="https://github.com/8kgchymjf6-lgtm/coreguard/releases/tag/v1.0">
                         Download CoreGuard 1.0
                     </a>
-                    <a class="button button-secondary" href="getting-started.html">
-                        Getting started
+                    <a class="button button-secondary" href="#walkthrough">
+                        See it in action
                     </a>
                 </div>
 
@@ -90,11 +90,67 @@
                     &middot; Local Bitcoin Core node required
                 </p>
 
-                <div class="showcase">
-                    <a class="screenshot-link" href="assets/images/screenshots/01-dashboard.png" target="_blank" rel="noopener noreferrer" aria-label="View dashboard screenshot in a new tab"><img src="assets/images/screenshots/01-dashboard.png"
-                         width="2880" height="1800"
-                         fetchpriority="high"
-                         alt="CoreGuard dashboard showing Bitcoin synchronization, peer connections and Tor status"></a>
+            </div>
+        </section>
+
+        <section class="section walkthrough" id="walkthrough" aria-labelledby="walkthrough-title">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 id="walkthrough-title">From the menu bar to the details</h2>
+                    <p>
+                        I built CoreGuard so I could check my Bitcoin node
+                        without opening a separate window or switching to
+                        the terminal every time.
+                    </p>
+                </div>
+
+                <details class="faq walkthrough-step" name="coreguard-view" open>
+                    <summary>Check your node at a glance</summary>
+                    <div class="faq-content">
+                        <p>
+                            Select the CoreGuard icon in the macOS menu bar
+                            to see your current block, sync status and peer connections.
+                        </p>
+                        <a class="screenshot-link" href="assets/images/screenshots/01-dashboard.png" target="_blank" rel="noopener noreferrer" aria-label="Open the dashboard screenshot at full size">
+                            <img src="assets/images/screenshots/01-dashboard.png"
+                                 width="2880" height="1800" loading="lazy"
+                                 alt="CoreGuard dashboard showing block height, sync status and peer counts">
+                        </a>
+                    </div>
+                </details>
+
+                <details class="faq walkthrough-step" name="coreguard-view">
+                    <summary>Inspect Tor connectivity</summary>
+                    <div class="faq-content">
+                        <p>
+                            With local Tor configured, open Details to inspect
+                            proxy availability, bootstrap progress and circuit status.
+                        </p>
+                        <a class="screenshot-link" href="assets/images/screenshots/02-tor.png" target="_blank" rel="noopener noreferrer" aria-label="Open the Tor diagnostics screenshot at full size">
+                            <img src="assets/images/screenshots/02-tor.png"
+                                 width="2880" height="1800" loading="lazy"
+                                 alt="CoreGuard Tor diagnostics showing proxy and circuit status">
+                        </a>
+                    </div>
+                </details>
+
+                <details class="faq walkthrough-step" name="coreguard-view">
+                    <summary>Review recent node history</summary>
+                    <div class="faq-content">
+                        <p>
+                            Open Node history to review up to seven days of
+                            locally stored sync, peer and network activity.
+                        </p>
+                        <a class="screenshot-link" href="assets/images/screenshots/03-history.png" target="_blank" rel="noopener noreferrer" aria-label="Open the node history screenshot at full size">
+                            <img src="assets/images/screenshots/03-history.png"
+                                 width="2880" height="1800" loading="lazy"
+                                 alt="CoreGuard history charts for synchronization, peers and network traffic">
+                        </a>
+                    </div>
+                </details>
+
+                <div class="actions">
+                    <a class="button button-secondary" href="getting-started.html">Set up CoreGuard</a>
                 </div>
             </div>
         </section>
@@ -102,49 +158,19 @@
         <section class="section" id="features">
             <div class="container">
                 <div class="section-heading">
-                    <div class="eyebrow">Built for node operators</div>
-                    <h2>Clarity at every glance.</h2>
+                    <h2>Node profiles and alerts</h2>
                     <p>
-                        Essential node information and detailed diagnostics,
-                        thoughtfully integrated into a native macOS experience.
+                        Choose the settings and notifications that fit your node.
                     </p>
                 </div>
 
                 <div class="feature-grid">
                     <article class="feature-card">
-                        <a class="screenshot-link" href="assets/images/screenshots/02-tor.png" target="_blank" rel="noopener noreferrer" aria-label="View Tor diagnostics screenshot in a new tab"><img src="assets/images/screenshots/02-tor.png"
-                             width="2880" height="1800" loading="lazy"
-                             alt="Tor connectivity and circuit diagnostics"></a>
-                        <div class="feature-content">
-                            <h3>Understand your Tor connectivity.</h3>
-                            <p>
-                                Inspect local proxy availability, bootstrap
-                                progress, circuit establishment and verified
-                                peer connections.
-                            </p>
-                        </div>
-                    </article>
-
-                    <article class="feature-card">
-                        <a class="screenshot-link" href="assets/images/screenshots/03-history.png" target="_blank" rel="noopener noreferrer" aria-label="View monitoring history screenshot in a new tab"><img src="assets/images/screenshots/03-history.png"
-                             width="2880" height="1800" loading="lazy"
-                             alt="Historical node monitoring charts"></a>
-                        <div class="feature-content">
-                            <h3>Follow your node over time.</h3>
-                            <p>
-                                Review historical synchronization, peer
-                                connectivity and network traffic with
-                                locally stored monitoring samples.
-                            </p>
-                        </div>
-                    </article>
-
-                    <article class="feature-card">
                         <a class="screenshot-link" href="assets/images/screenshots/04-configuration.png" target="_blank" rel="noopener noreferrer" aria-label="View node configuration screenshot in a new tab"><img src="assets/images/screenshots/04-configuration.png"
                              width="2880" height="1800" loading="lazy"
                              alt="Node profile and connection settings"></a>
                         <div class="feature-content">
-                            <h3>Your node. Your configuration.</h3>
+                            <h3>Manage node profiles</h3>
                             <p>
                                 Manage individual node profiles, network
                                 settings and local connection preferences
@@ -158,7 +184,7 @@
                              width="2880" height="1800" loading="lazy"
                              alt="CoreGuard notification preferences"></a>
                         <div class="feature-content">
-                            <h3>Stay informed.</h3>
+                            <h3>Choose which alerts you receive</h3>
                             <p>
                                 Receive local notifications for connection
                                 interruptions, Bitcoin Core warnings and
@@ -173,8 +199,7 @@
         <section class="section section-alt">
             <div class="container">
                 <div class="section-heading">
-                    <div class="eyebrow">Designed with purpose</div>
-                    <h2>Local by design.</h2>
+                    <h2>Local by design</h2>
                     <p>
                         Your monitoring information stays on your Mac.
                         No cloud monitoring service or application account.
@@ -215,8 +240,7 @@
         <section class="section">
             <div class="container">
                 <div class="section-heading">
-                    <div class="eyebrow">CoreGuard for Mac</div>
-                    <h2>Simple. Focused. Independent.</h2>
+                    <h2>Get CoreGuard for Mac</h2>
                     <p>
                         Free and open source.
                         No subscriptions or in-app purchases.
@@ -251,7 +275,6 @@
                          width="40" height="40" alt="">
                     <span>CoreGuard</span>
                 </a>
-                <p>Your node. Your network. Your control.</p>
                 <p>Independent Bitcoin Core monitoring for macOS.</p>
                 <p>© 2026 Matias Lund</p>
             </div>
@@ -259,6 +282,7 @@
                 <a href="index.html">Home</a>
                 <a href="getting-started.html">Getting Started</a>
                 <a href="support.html">Support</a>
+                <a href="https://github.com/8kgchymjf6-lgtm/coreguard">Source code</a>
                 <a href="privacy.html">Privacy Policy</a>
             </nav>
         </div>
