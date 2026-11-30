@@ -7,7 +7,7 @@
     <meta name="theme-color" content="#0c0e12">
     <title>CoreGuard — Bitcoin Node Monitor for Mac</title>
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
-    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/styles.css?v=browser-demo">
 
     <link rel="canonical" href="https://8kgchymjf6-lgtm.github.io/coreguard-website/">
     <meta property="og:type" content="website">
@@ -80,8 +80,8 @@
                     <a class="button button-primary" href="https://github.com/8kgchymjf6-lgtm/coreguard/releases/tag/v1.0">
                         Download CoreGuard 1.0
                     </a>
-                    <a class="button button-secondary" href="#walkthrough">
-                        See it in action
+                    <a class="button button-secondary" href="#demo">
+                        Try the demo
                     </a>
                 </div>
 
@@ -90,6 +90,77 @@
                     &middot; Local Bitcoin Core node required
                 </p>
 
+            </div>
+        </section>
+
+        <section class="section" id="demo" aria-labelledby="demo-title">
+            <div class="container principle node-demo">
+                <div>
+                    <h2 id="demo-title">Try the CoreGuard dashboard</h2>
+                    <p id="demo-description">
+                        Switch between a synced node and one that is still syncing.
+                        This preview uses sample data and needs no download or Bitcoin node.
+                    </p>
+                </div>
+
+                <fieldset class="demo-dashboard" aria-describedby="demo-description">
+                    <legend>Node status</legend>
+                    <input type="radio" name="demo-status" id="demo-synced" checked>
+                    <label for="demo-synced">Synced</label>
+                    <input type="radio" name="demo-status" id="demo-syncing">
+                    <label for="demo-syncing">Syncing</label>
+
+                    <div class="demo-window">
+                        <div class="demo-window-title">
+                            <img src="assets/images/coreguard-brand.png" width="36" height="36" alt="">
+                            <div><strong>CoreGuard</strong><span>Bitcoin Mainnet</span></div>
+                        </div>
+
+                        <div class="demo-content">
+                            <div class="demo-panel demo-panel-synced" role="region" aria-label="Synced node example">
+                                <div class="demo-block">
+                                    <div class="demo-block-heading"><span>Current block</span><strong>✓&nbsp; Synced</strong></div>
+                                    <div class="demo-height">978,050</div>
+                                    <span>Latest block: 8 minutes ago</span>
+                                </div>
+                                <dl class="demo-metrics">
+                                    <div><dt>Peer connections</dt><dd>10 out · 3 in <small>13 connected in total</small></dd></div>
+                                    <div><dt>Tor proxy peers</dt><dd>10 / 10 <small>1 confirmed · 9 pending</small></dd></div>
+                                </dl>
+                            </div>
+
+                            <div class="demo-panel demo-panel-syncing" role="region" aria-label="Syncing node example">
+                                <div class="demo-block">
+                                    <div class="demo-block-heading"><span>Current block</span><strong>Syncing</strong></div>
+                                    <div class="demo-height">958,489</div>
+                                    <div class="demo-progress">
+                                        <label for="syncing-progress">Blockchain sync</label>
+                                        <span aria-hidden="true">98%</span>
+                                        <progress id="syncing-progress" max="100" value="98">98%</progress>
+                                    </div>
+                                </div>
+                                <dl class="demo-metrics">
+                                    <div><dt>Peer connections</dt><dd>4 out · 0 in <small>4 connected in total</small></dd></div>
+                                    <div><dt>Tor proxy peers</dt><dd>4 / 4 <small>1 confirmed · 3 pending</small></dd></div>
+                                </dl>
+                            </div>
+
+                            <details class="demo-disclosure">
+                                <summary>Details</summary>
+                                <dl><dt>Tor proxy</dt><dd>Available</dd><dt>Tor bootstrap</dt><dd>100%</dd></dl>
+                            </details>
+                            <details class="demo-disclosure">
+                                <summary>Node history · 7 days</summary>
+                                <p>Today's example shows more outbound peers than yesterday.</p>
+                            </details>
+                            <details class="demo-disclosure">
+                                <summary>Recent alerts</summary>
+                                <p>No alerts in this example.</p>
+                            </details>
+                        </div>
+                        <div class="demo-window-footer">Sample data</div>
+                    </div>
+                </fieldset>
             </div>
         </section>
 
