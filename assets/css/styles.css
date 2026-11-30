@@ -582,3 +582,27 @@ p {
         padding-inline: 12px;
     }
 }
+
+
+/* Setup after the product walkthrough */
+
+.install-panel {
+    margin-top: 32px;
+    padding: clamp(24px, 5vw, 44px);
+    text-align: center;
+}
+
+.install-panel .install-requirements {
+    color: var(--text);
+}
+
+.install-panel p:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 480px) {
+    .install-panel .actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
