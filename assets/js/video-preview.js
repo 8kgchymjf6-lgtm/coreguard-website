@@ -8,7 +8,8 @@
     let automaticPause = false;
 
     function updatePlayback() {
-        if (!visible || document.hidden || reducedMotion.matches) {
+        if (reducedMotion.matches) return;
+        if (!visible || document.hidden) {
             if (!video.paused) {
                 automaticPause = true;
                 video.pause();
@@ -32,11 +33,19 @@
     });
 
     const observer = new IntersectionObserver(([entry]) => {
-        visible = entry.isIntersecting && entry.intersectionRatio >= 0.6;
+        // Separate start and stop thresholds prevent repeated toggling.
+        visible = entry.isIntersecting && entry.intersectionRatio >= (visible ? 0.35 : 0.6);
         updatePlayback();
-    }, { threshold: [0, 0.6] });
+    }, { threshold: [0, 0.35, 0.6] });
 
     observer.observe(video);
     document.addEventListener("visibilitychange", updatePlayback);
-    reducedMotion.addEventListener("change", updatePlayback);
+    reducedMotion.addEventListener("change", () => {
+        if (reducedMotion.matches && !video.paused) {
+            automaticPause = true;
+            video.pause();
+        } else {
+            updatePlayback();
+        }
+    });
 })();
