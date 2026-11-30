@@ -114,20 +114,20 @@
             <h2>03. Connect your node</h2>
 
             <ol>
-                <li>Open CoreGuard settings.</li>
-                <li>Select the Node settings tab.</li>
-                <li>Choose your Bitcoin Core root data directory.</li>
-                <li>Configure the network and RPC port if necessary.</li>
-                <li>Apply your settings and return to the dashboard.</li>
+                <li>From the menu bar dashboard, click <strong>Choose data folder…</strong>.</li>
+                <li>
+                    If Bitcoin Core uses the standard location, press
+                    <kbd>Shift</kbd> + <kbd>Command</kbd> + <kbd>G</kbd> in the folder picker
+                    and enter <code>~/Library/Application Support/Bitcoin</code>.
+                    If you chose a custom location, select that Bitcoin Core data folder instead.
+                </li>
+                <li>Confirm the folder and wait for CoreGuard to check the connection.</li>
             </ol>
 
-            <p>The standard Bitcoin Core data directory on macOS is:</p>
-
-            <p><code>~/Library/Application Support/Bitcoin</code></p>
-
             <p>
-                CoreGuard uses the local RPC authentication cookie
-                and read-only access to authorized resources.
+                Select the Bitcoin Core data folder itself. CoreGuard finds the local
+                authentication cookie there, using the configured network, and connects
+                with read-only access.
             </p>
 
             <div class="showcase">
@@ -149,10 +149,13 @@
                 synchronization and peer connections.
             </p>
 
-            <p>
-                If the connection is unavailable, check your node
-                configuration and use the manual Refresh function.
-            </p>
+            <p>If you see <strong>Connection unavailable</strong>:</p>
+            <ul>
+                <li>Check that Bitcoin Core is running and that RPC is enabled.</li>
+                <li>If CoreGuard cannot read the local cookie, use <strong>Choose data folder…</strong> to select the folder again.</li>
+                <li>For a different network or RPC port, open <strong>Connection settings…</strong> and match your node.</li>
+                <li>Click <strong>Try again</strong> after checking the settings.</li>
+            </ul>
 
             <h2>05. Configure Tor diagnostics</h2>
 
