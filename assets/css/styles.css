@@ -113,8 +113,8 @@ img {
     text-align: center;
     background: radial-gradient(
         ellipse at 50% 0%,
-        rgba(53, 65, 83, .52) 0%,
-        transparent 65%
+        rgba(53, 65, 83, .42) 0%,
+        transparent 72%
     );
 }
 
@@ -150,7 +150,7 @@ h2 {
 }
 
 h3 {
-    font-size: 24px;
+    font-size: clamp(21px, 2.4vw, 24px);
     margin: 0 0 12px;
 }
 
@@ -318,7 +318,7 @@ p {
 
 .site-footer {
     border-top: 1px solid var(--border);
-    padding: 36px 0;
+    padding: 28px 0;
     color: var(--muted);
     font-size: 13px;
 }
@@ -618,8 +618,9 @@ p {
     width: 100%;
     height: auto;
     border: 1px solid var(--border);
-    border-radius: 12px;
+    border-radius: 16px;
     background: var(--background);
+    box-shadow: 0 12px 32px #0004;
 }
 
 .node-demo {
@@ -695,6 +696,8 @@ p {
     align-items: center;
     gap: 10px;
     padding: 12px 16px;
+    background: linear-gradient(180deg, #ffffff08, transparent);
+    border-radius: 19px 19px 0 0;
     border-bottom: 1px solid #454545;
 }
 
@@ -804,7 +807,7 @@ p {
 
 .demo-disclosure summary {
     min-height: 44px;
-    padding: 8px 10px;
+    padding: 12px 10px;
     border-radius: 11px;
     cursor: pointer;
     font-weight: 600;
@@ -854,6 +857,8 @@ p {
 @media (max-width: 480px) {
     .site-header { position: static; }
     .hero { padding-block: 40px 32px; }
+    .node-demo { gap: 20px; }
+    .menu-demo { gap: 20px; }
     .faq summary { padding-inline: 16px; }
     .faq-content { padding-inline: 16px; }
     .footer-layout { gap: 16px; }
