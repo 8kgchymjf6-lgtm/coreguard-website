@@ -24,3 +24,8 @@ jobs:
           python-version: '3.12'
       - name: Validate website
         run: python3 tests/validate-website.py
+      - name: Validate JavaScript
+        run: |
+          node --check assets/js/video-preview.js
+          node --check assets/js/image-viewer.js
+          node --test tests/website.test.cjs
