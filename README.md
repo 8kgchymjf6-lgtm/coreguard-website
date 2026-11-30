@@ -33,6 +33,12 @@ Run:
 
     python3 tests/validate-website.py
 
+## Contributing and security
+
+See the [contribution guide](CONTRIBUTING.md) for local checks and the
+[security policy](SECURITY.md) for private vulnerability reporting. For help
+using the app, start with the [support page](support.html).
+
 ## Publication
 
 The website is published through GitHub Pages, and CoreGuard 1.0 is available as a free, stable GitHub release.
