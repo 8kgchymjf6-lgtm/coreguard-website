@@ -552,3 +552,33 @@ p {
 .faq-content ul:last-child {
     margin-bottom: 0;
 }
+
+
+/* Product walkthrough */
+
+.walkthrough {
+    padding-top: 0;
+}
+
+.walkthrough .container {
+    max-width: 960px;
+}
+
+.walkthrough-step .screenshot-link {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.walkthrough-step img {
+    width: 100%;
+}
+
+.walkthrough-step .faq-content > p {
+    margin-top: 0;
+}
+
+@media (max-width: 480px) {
+    .walkthrough-step .faq-content {
+        padding-inline: 12px;
+    }
+}
