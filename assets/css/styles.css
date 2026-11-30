@@ -587,13 +587,8 @@ p {
 /* Setup after the product walkthrough */
 
 .install-panel {
-    margin-top: 32px;
     padding: clamp(24px, 5vw, 44px);
     text-align: center;
-}
-
-.install-panel .install-requirements {
-    color: var(--text);
 }
 
 .install-panel p:last-child {
@@ -842,4 +837,28 @@ p {
         max-width: 390px;
         margin-inline: auto;
     }
+}
+
+/* Compact layout and accessible demo controls */
+.hero { padding-block: 64px 48px; }
+.section { padding-block: clamp(48px, 7vw, 80px); }
+.walkthrough { padding-top: 0; }
+.section-heading { margin-bottom: clamp(24px, 4vw, 40px); }
+.demo-dashboard > label { display: inline-flex; align-items: center; min-height: 44px; }
+.demo-disclosure summary { min-height: 44px; }
+.demo-metrics div { min-width: 0; overflow-wrap: anywhere; }
+.document { overflow-wrap: anywhere; }
+.footer-links a[aria-current="page"] { color: var(--text); text-decoration: underline; }
+@media (max-width: 480px) {
+    .site-header { position: static; }
+    html { scroll-padding-top: 16px; }
+    .hero { padding-block: 40px 32px; }
+    .faq summary { padding-inline: 16px; }
+    .faq-content { padding-inline: 16px; }
+    .footer-layout { gap: 16px; }
+    .footer-links { gap: 0 16px; }
+}
+@media (max-width: 360px) {
+    .demo-metrics { grid-template-columns: minmax(0, 1fr); }
+    .demo-block-heading { flex-wrap: wrap; }
 }
