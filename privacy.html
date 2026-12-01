@@ -60,13 +60,13 @@
             <h2>01. Overview</h2>
 
             <p>
-                CoreGuard is a native macOS application for monitoring
-                locally accessible Bitcoin Core nodes.
+                CoreGuard is a free, open-source macOS application for monitoring
+                locally running Bitcoin Core nodes and Tor services.
             </p>
 
             <p>
                 CoreGuard operates without advertising, analytics
-                tracking, cloud-based monitoring or an application
+                tracking, telemetry, cloud-based monitoring or an application
                 user account.
             </p>
 
@@ -111,7 +111,7 @@
             <h2>04. Network communication</h2>
 
             <p>
-                CoreGuard communicates with local Bitcoin Core RPC,
+                CoreGuard communicates through loopback connections with local Bitcoin Core RPC,
                 SOCKS5 and Tor ControlPort endpoints.
                 Bitcoin Core RPC requests are read-only.
             </p>
@@ -135,9 +135,9 @@
             </p>
 
             <ul>
-                <li>Monitoring history uses a rolling seven-day window. Older samples are excluded when history is loaded and removed from persistent storage when new samples are saved. Previously stored samples may remain on disk until then.</li>
-                <li>Alert history retains up to 50 events per node profile.</li>
-                <li>Monitoring history can be cleared through the application.</li>
+                <li>Monitoring history uses a rolling seven-day window. Expired samples are removed from persistent storage when the relevant history is loaded or new measurements are recorded in the current development version. Older releases may retain expired samples until new samples are saved.</li>
+                <li>Alert history retains up to 50 events per node profile. Previously unassigned notification history may be maintained separately.</li>
+                <li>Monitoring and notification history can be cleared through the application. In the current development version, deleting a node profile removes its associated history and file-access bookmarks.</li>
             </ul>
 
             <p>
@@ -172,14 +172,13 @@
             </p>
 
             <p>
-                Diagnostic information deliberately copied and shared
-                by a user is outside automatic application monitoring.
+                Users may voluntarily copy and share a locally generated diagnostic summary containing macOS version, Bitcoin Core connection and synchronization status, blockchain height, aggregate peer information, network and Tor status, and monitoring timestamps. The summary does not intentionally include authentication cookie contents, local file paths or individual peer addresses. Review diagnostic information before sharing it.
             </p>
 
-            <h2>08. Distribution</h2>
+            <h2>08. Open source and distribution</h2>
 
             <p>
-                CoreGuard is distributed free of charge through GitHub.
+                CoreGuard is distributed free of charge through GitHub under the <a href="https://github.com/8kgchymjf6-lgtm/coreguard/blob/main/LICENSE">MIT License</a>. This policy applies to official distributions and the official website. Independently modified or redistributed versions may have different privacy practices.
                 CoreGuard does not process payments.
                 Apple and GitHub operate their respective services
                 under their own privacy policies and terms.
@@ -228,6 +227,9 @@
                 CoreGuard does not automatically transmit diagnostic
                 information to GitHub or the project maintainer.
             </p>
+            <p>
+                Information voluntarily submitted through GitHub may be processed by the maintainer to investigate problems, maintain the software or respond to support requests. Where the GDPR applies, this may be based on legitimate interests under Article 6(1)(f), subject to applicable requirements and balancing of individual rights. Retention depends on the ongoing need for these purposes, legal obligations and GitHub's independent retention practices. Security vulnerabilities should be reported through <a href="https://github.com/8kgchymjf6-lgtm/coreguard/security/advisories/new">private vulnerability reporting</a>.
+            </p>
 
             <div class="notice">
                 <strong>Protect your sensitive information</strong>
@@ -248,9 +250,9 @@
             <h2>13. Publisher and contact</h2>
 
             <ul>
-                <li>Publisher and data controller: Matias Lund.</li>
+                <li>Publisher: Matias Lund, Denmark. The publisher acts as data controller where he determines the purposes and means of processing personal data.</li>
                 <li>Privacy inquiries: A suitable private contact route has not yet been established. Please do not publish personal information in GitHub Issues.</li>
-                <li>Last updated: 29 November 2026.</li>
+                <li>Last updated: 1 December 2026.</li>
             </ul>
 
             <p>
