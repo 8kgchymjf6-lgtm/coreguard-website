@@ -6,7 +6,7 @@ a native Bitcoin Core monitoring application for macOS.
 ## Architecture
 
 - Static HTML and CSS.
-- No JavaScript dependencies.
+- Dependency-free JavaScript for the video preview and image viewer.
 - No external fonts or analytics scripts.
 - Responsive layout and native HTML interactions.
 - GitHub Pages deployment.
@@ -29,9 +29,12 @@ Open http://127.0.0.1:8080 in a browser.
 
 ## Validation
 
-Run:
+Run the same checks as GitHub Actions:
 
     python3 tests/validate-website.py
+    node --check assets/js/video-preview.js
+    node --check assets/js/image-viewer.js
+    node --test tests/website.test.cjs
 
 ## Contributing and security
 
