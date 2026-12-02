@@ -4,6 +4,8 @@ about: Report a reproducible issue with the CoreGuard website
 title: ""
 ---
 
+This issue will be public. Read the [CoreGuard Privacy Policy](https://8kgchymjf6-lgtm.github.io/coreguard-website/privacy.html) before sharing diagnostics or other information.
+
 ## Description
 
 ## Steps to reproduce
