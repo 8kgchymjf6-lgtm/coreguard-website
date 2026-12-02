@@ -36,6 +36,17 @@ Run the same checks as GitHub Actions:
     node --check assets/js/image-viewer.js
     node --test tests/website.test.cjs
 
+The browser test checks keyboard interaction with the demo in Chromium.
+With a Python virtual environment active, install the same Playwright version
+used in CI and run the test:
+
+    python3 -m pip install playwright==1.65.3
+    python3 -m playwright install chromium
+    python3 tests/test-demo-browser.py
+
+On Linux, use `python3 -m playwright install --with-deps chromium` if the
+system needs Chromium dependencies.
+
 ## Contributing and security
 
 See the [contribution guide](CONTRIBUTING.md) for local checks and the
