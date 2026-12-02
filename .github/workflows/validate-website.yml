@@ -14,7 +14,7 @@ jobs:
   validate:
     name: Website validation
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -29,3 +29,9 @@ jobs:
           node --check assets/js/video-preview.js
           node --check assets/js/image-viewer.js
           node --test tests/website.test.cjs
+      - name: Install Chromium test runner
+        run: |
+          python -m pip install playwright==1.65.3
+          python -m playwright install --with-deps chromium
+      - name: Test demo keyboard interaction
+        run: python tests/test-demo-browser.py
